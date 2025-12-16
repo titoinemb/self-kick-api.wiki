@@ -1,7 +1,7 @@
 - **Endpoint:** `https://kick.com/api/v1/channels/<name>`
 - **Method:** GET
 - **Description:** 
-- **Type:** <a href="./@types/api/channel/api-v1-channels.d.ts">File</a>
+- **Type:** <a href="https://github.com/titoinemb/self-kick-api/blob/main/%40types/api/channel/api-v1-channels.d.ts">File</a>
 
 #### Response:
 ```json
