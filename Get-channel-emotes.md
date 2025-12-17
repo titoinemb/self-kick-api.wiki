@@ -2,6 +2,7 @@
 - **Method:** GET
 - **Description:** get channel emotes
 - **Type:** <a href="https://github.com/titoinemb/self-kick-api/blob/main/%40types/api/emotes.d.ts">File</a>
+- **Script example:** <a href="https://github.com/titoinemb/self-kick-api/blob/main/lib/api/emotes.rb">File</a>
 
 #### Response:
 ```json
