@@ -84,6 +84,7 @@
 
 #### Response:
 ```json
+{
   "content": <string>,
   "type": <"message" | "reply">,
   "metadata": {
@@ -98,4 +99,5 @@
       }
     }
   }
+}
 ```
