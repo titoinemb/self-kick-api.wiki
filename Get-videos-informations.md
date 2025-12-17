@@ -1,4 +1,4 @@
-- **Endpoint:** `https://kick.com/video/<uuid>`
+- **Endpoint:** `https://kick.com/api/v1/video/<uuid>`
 - **Method:** GET
 - **Description:** get video/vods informations
 - **Type:** <a href="https://github.com/titoinemb/self-kick-api/blob/main/%40types/api/v1/video.d.ts">File</a>
