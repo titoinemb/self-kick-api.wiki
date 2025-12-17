@@ -2,6 +2,7 @@
 - **Method:** POST
 - **Description:** 
 - **Type:** <a href="https://github.com/titoinemb/self-kick-api/blob/main/%40types/api/v2/message/send.d.ts">File</a>
+- **Script example:** <a href="https://github.com/titoinemb/self-kick-api/blob/main/lib/api/emotes.rb">File</a>
 
 #### Request:
 ```json
