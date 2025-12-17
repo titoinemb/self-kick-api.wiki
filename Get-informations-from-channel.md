@@ -2,6 +2,7 @@
 - **Method:** GET
 - **Description:** 
 - **Type:** <a href="https://github.com/titoinemb/self-kick-api/blob/main/%40types/api/v1/channels.d.ts">File</a>
+- **Script example:** <a href="https://github.com/titoinemb/self-kick-api/blob/main/lib/api/v1/channels.rb">File</a>
 
 #### Response:
 ```json
