@@ -6,3 +6,4 @@ Welcome to the self-kick-api wiki!
 - [Get informations from channel](https://github.com/titoinemb/self-kick-api/wiki/Get-informations-from-channel)
 - [Send Message](https://github.com/titoinemb/self-kick-api/wiki/Send-message)
 - [Get videos informations](https://github.com/titoinemb/self-kick-api/wiki/Get-videos-informations)
+- [Login](https://github.com/titoinemb/self-kick-api/wiki/Login)
