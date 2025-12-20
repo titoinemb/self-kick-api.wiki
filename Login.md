@@ -8,7 +8,7 @@
 ```json
 {
   "code": <String | (never or null idk)>,
-  "email:" <String>,
+  "email": <String>,
   "isMobileRequest": <Boolean>,
   "on_time_password": <String>,
   "password": <String>
