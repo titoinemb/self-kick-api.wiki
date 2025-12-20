@@ -10,7 +10,7 @@
   "code": <String | (never or null, idk)>,
   "email": <String>,
   "isMobileRequest": <Boolean>,
-  "on_time_password": <String>,
+  "on_time_password": <String | (never or null, idk)>,
   "password": <String>
 }
 ```
