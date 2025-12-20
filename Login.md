@@ -7,7 +7,7 @@
 #### Request:
 ```json
 {
-  "code": <String | (never or null idk)>,
+  "code": <String | (never or null, idk)>,
   "email": <String>,
   "isMobileRequest": <Boolean>,
   "on_time_password": <String>,
